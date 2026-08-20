@@ -28,9 +28,7 @@ StudyFocusTracker 是一个面向大学生、研究生自习场景的单页 Web 
 
 ## 功能展示
 
-项目首页截图位置：
-
-![StudyFocusTracker 首页](docs/images/home.png)
+![项目首页](docs/images/home.png)
 
 功能模块：
 
