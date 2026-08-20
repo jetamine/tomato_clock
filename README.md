@@ -4,6 +4,10 @@
 
 轻量化学习专注打卡工具。
 
+## Online Demo
+
+https://jetamine.github.io/tomato_clock/
+
 StudyFocusTracker 是一个面向大学生、研究生自习场景的单页 Web 应用，用于管理学习任务、进行番茄专注计时、完成每日学习打卡，并通过图表查看学习时间变化。
 
 核心功能：
